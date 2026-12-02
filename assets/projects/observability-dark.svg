@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" role="img" aria-labelledby="t">
+  <title id="t">Intelligent Microservices Observability</title>
+  <defs><linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset=".5" stop-color="#00D9FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><clipPath id="c"><rect x="0.5" y="0.5" width="389" height="389" rx="16"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="389" height="389" rx="16" fill="#161B22" stroke="#30363D"/>
+  <rect width="390" height="4" fill="url(#accent)" clip-path="url(#c)"/>
+  <text x="20" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.5" fill="#8B949E">PFA · ENSIAS — OBSERVABILITY &amp; AIOPS</text>
+  <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Intelligent Microservices</text>
+  <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Observability</text>
+  <circle cx="23" cy="109.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Metrics, logs and distributed traces of</text>
+  <text x="33" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">containerized Spring Boot microservices.</text>
+  <circle cx="23" cy="148.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Chaos engineering (CPU, memory, latency, 5xx)</text>
+  <text x="33" y="171" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">produced ~11,500 labelled samples.</text>
+  <circle cx="23" cy="187.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">RandomForest model classifying 5 service states</text>
+  <text x="33" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">in real time.</text>
+  <circle cx="23" cy="226.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="231" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">AI-assisted remediation (LLaMA 3.1 via Groq)</text>
+  <text x="33" y="249" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">with direct Docker actions.</text>
+  <rect x="20" y="268" width="88" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="64" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Spring Boot</text>
+  <rect x="114" y="268" width="62" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="145" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">FastAPI</text>
+  <rect x="182" y="268" width="49" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="206.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">React</text>
+  <rect x="237" y="268" width="55" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="264.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Docker</text>
+  <rect x="20" y="296" width="81" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="60.5" y="311" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Prometheus</text>
+  <rect x="107" y="296" width="62" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="138" y="311" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Grafana</text>
+  <rect x="175" y="296" width="42" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="196" y="311" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Loki</text>
+  <rect x="223" y="296" width="55" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="250.5" y="311" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Jaeger</text>
+  <rect x="20" y="324" width="94" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="67" y="339" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Scikit-learn</text>
+  <text x="20" y="368" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#58A6FF">github.com/anasmidaoui/plateforme-de_monitoring →</text>
+</svg>

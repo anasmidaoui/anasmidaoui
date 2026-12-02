@@ -1,0 +1,44 @@
+# Generates the contribution "snake" animation (light and dark) every day
+# and publishes it on the `output` branch, which the README reads.
+name: Contribution snake
+
+on:
+  schedule:
+    - cron: "0 2 * * *" # every day at 02:00 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+
+# No permission by default; the job only gets what it needs.
+permissions: {}
+
+concurrency:
+  group: snake
+  cancel-in-progress: true
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # push the generated SVGs to the `output` branch
+    steps:
+      - name: Generate the snake animations
+        uses: Platane/snk@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-snake.svg?color_snake=#8B5CF6&color_dots=#EFF2F5,#C8DEFF,#8DB9F5,#4C8EE6,#0969DA
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#00D9FF&color_dots=#161B22,#0E2A47,#1B4F86,#2F7BD1,#58A6FF
+
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        with:
+          target_branch: output
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: update contribution snake"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

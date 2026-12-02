@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" role="img" aria-labelledby="t">
+  <title id="t">Human Activity Recognition — Wi-Fi CSI</title>
+  <defs><linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset=".5" stop-color="#00D9FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><clipPath id="c"><rect x="0.5" y="0.5" width="389" height="389" rx="16"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="389" height="389" rx="16" fill="#161B22" stroke="#30363D"/>
+  <rect width="390" height="4" fill="url(#accent)" clip-path="url(#c)"/>
+  <text x="20" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.5" fill="#8B949E">INTERNSHIP · MOHAMMED VI UNIVERSITY HOSPITAL — AI</text>
+  <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">Human Activity Recognition — Wi-Fi</text>
+  <text x="20" y="88" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">CSI</text>
+  <circle cx="23" cy="109.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="114" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Activity recognition from Wi-Fi Channel State</text>
+  <text x="33" y="132" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Information (CSI) signals.</text>
+  <circle cx="23" cy="148.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="153" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Preprocessing: .dat to .csv conversion,</text>
+  <text x="33" y="171" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">normalization, segmentation.</text>
+  <circle cx="23" cy="187.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="192" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Three deep learning models: 1D CNN, BLSTM, GRU +</text>
+  <text x="33" y="210" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">CNN (TensorFlow/Keras).</text>
+  <circle cx="23" cy="226.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="231" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Flask web app to upload CSV files and visualize</text>
+  <text x="33" y="249" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">predictions in real time.</text>
+  <rect x="20" y="268" width="55" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="47.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Python</text>
+  <rect x="81" y="268" width="81" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="121.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">TensorFlow</text>
+  <rect x="168" y="268" width="49" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="192.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Keras</text>
+  <rect x="223" y="268" width="55" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="250.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Pandas</text>
+  <rect x="284" y="268" width="49" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="308.5" y="283" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">NumPy</text>
+  <rect x="20" y="296" width="49" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="44.5" y="311" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Flask</text>
+  <text x="20" y="368" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" fill="#8B949E">Internship project — source code not public</text>
+</svg>

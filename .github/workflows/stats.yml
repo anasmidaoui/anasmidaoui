@@ -1,0 +1,54 @@
+# Self-hosted GitHub statistics (activity, languages, weekly graph, calendar), light and dark.
+# Generated every day from the GitHub GraphQL API and published on the `stats` branch,
+# so the README does not depend on third-party stats services.
+name: GitHub stats
+
+on:
+  schedule:
+    - cron: "15 2 * * *" # every day at 02:15 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/scripts/generate-stats.mjs"
+      - ".github/workflows/stats.yml"
+
+# No permission by default; the job only gets what it needs.
+permissions: {}
+
+concurrency:
+  group: stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write # read the script, push the generated SVGs to the `stats` branch
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Set up Node.js
+        uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 22
+
+      - name: Generate the statistics cards
+        run: node .github/scripts/generate-stats.mjs "$OWNER" dist
+        env:
+          OWNER: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish to the stats branch
+        uses: crazy-max/ghaction-github-pages@1d6ee9b181a81033a16bd707a1401afa978daab4 # v5.0.0
+        with:
+          target_branch: stats
+          build_dir: dist
+          jekyll: false
+          commit_message: "chore: update GitHub stats"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

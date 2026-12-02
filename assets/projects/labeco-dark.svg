@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="390" viewBox="0 0 390 390" role="img" aria-labelledby="t">
+  <title id="t">B2B E-commerce Platform — LabEco</title>
+  <defs><linearGradient id="accent" x1="0" x2="1"><stop offset="0" stop-color="#58A6FF"/><stop offset=".5" stop-color="#00D9FF"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient><clipPath id="c"><rect x="0.5" y="0.5" width="389" height="389" rx="16"/></clipPath></defs>
+  <rect x="0.5" y="0.5" width="389" height="389" rx="16" fill="#161B22" stroke="#30363D"/>
+  <rect width="390" height="4" fill="url(#accent)" clip-path="url(#c)"/>
+  <text x="20" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.5" fill="#8B949E">INTERNSHIP · LABECO MAROC — MICROSERVICES</text>
+  <text x="20" y="64" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="700" fill="#F0F6FC">B2B E-commerce Platform — LabEco</text>
+  <circle cx="23" cy="85.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="90" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">B2B platform for laboratory equipment: 3,870</text>
+  <text x="33" y="108" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">products, 31,031 references.</text>
+  <circle cx="23" cy="124.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="129" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Spring Boot microservices (catalog, pricing,</text>
+  <text x="33" y="147" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">stock, orders), one PostgreSQL database each.</text>
+  <circle cx="23" cy="163.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="168" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Accent-insensitive full-text search, tiered</text>
+  <text x="33" y="186" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">pricing, stock and order management.</text>
+  <circle cx="23" cy="202.5" r="2.5" fill="#00D9FF"/>
+  <text x="33" y="207" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" fill="#8B949E">Deployed with Docker Compose and Nginx.</text>
+  <rect x="20" y="226" width="42" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="41" y="241" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Java</text>
+  <rect x="68" y="226" width="88" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="112" y="241" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Spring Boot</text>
+  <rect x="162" y="226" width="62" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="193" y="241" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Angular</text>
+  <rect x="230" y="226" width="81" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="270.5" y="241" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">PostgreSQL</text>
+  <rect x="20" y="254" width="55" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="47.5" y="269" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Docker</text>
+  <rect x="81" y="254" width="49" height="22" rx="11" fill="#21262D" stroke="#30363D"/>
+  <text x="105.5" y="269" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#F0F6FC">Nginx</text>
+  <text x="20" y="368" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#58A6FF">github.com/anasmidaoui/plateforme-labeco →</text>
+</svg>

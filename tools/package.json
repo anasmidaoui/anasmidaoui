@@ -1,0 +1,12 @@
+{
+  "name": "profile-assets",
+  "private": true,
+  "description": "Generates the SVG assets of the GitHub profile README",
+  "scripts": {
+    "build": "node build-assets.cjs"
+  },
+  "devDependencies": {
+    "sharp": "0.35.5",
+    "simple-icons": "16.38.1"
+  }
+}
